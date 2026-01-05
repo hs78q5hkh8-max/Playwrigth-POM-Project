@@ -1,0 +1,16 @@
+{
+  "name": "playwright-pom-project",
+  "version": "1.0.0",
+  "description": "Automated Web Testing using Playwright and Page Object Model",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:smoke": "npx playwright test --grep @smoke",
+    "test:functional": "npx playwright test --grep @functional",
+    "test:headed": "npx playwright test --headed",
+    "test:ui": "npx playwright test --ui",
+    "report": "npx playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.40.0"
+  }
+}
